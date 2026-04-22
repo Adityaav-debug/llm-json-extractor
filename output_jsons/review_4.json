@@ -1,0 +1,15 @@
+{
+  "review_id": "R0004",
+  "product_id": "PROD104",
+  "reviewer_name": null,
+  "rating": null,
+  "review_title": "Absolutely love it!",
+  "review_text": "Comfortable and stylish design.",
+  "sentiment": "positive",
+  "key_positive_features": [
+    "comfortable",
+    "stylish"
+  ],
+  "key_negative_issues": [],
+  "recommend_product": true
+}

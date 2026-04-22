@@ -1,0 +1,15 @@
+{
+  "review_id": "R0002",
+  "product_id": "PROD102",
+  "reviewer_name": null,
+  "rating": null,
+  "review_title": "Not recommended",
+  "review_text": "Terrible quality. Broke in 2 days.",
+  "sentiment": "negative",
+  "key_positive_features": [],
+  "key_negative_issues": [
+    "terrible quality",
+    "broke in 2 days"
+  ],
+  "recommend_product": false
+}

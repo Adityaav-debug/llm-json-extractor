@@ -1,0 +1,12 @@
+{
+  "review_id": "R0005",
+  "product_id": "PROD105",
+  "reviewer_name": null,
+  "rating": null,
+  "review_title": null,
+  "review_text": "Very disappointing. App crashes often and connection drops.",
+  "sentiment": "neutral",
+  "key_positive_features": [],
+  "key_negative_issues": [],
+  "recommend_product": false
+}
